@@ -1,54 +1,52 @@
-import type { SVGProps } from "react";
-import Image from "next/image";
-
-type AexLogoProps = SVGProps<SVGSVGElement> & {
-  fill?: string;
-};
-
-function AexLogo({ fill = "currentColor", ...props }: AexLogoProps) {
-  return (
-    <svg
-      width="286"
-      height="27"
-      viewBox="0 0 286 27"
-      fill="none"
-      xmlns="http://www.w3.org/2000/svg"
-      {...props}
-    >
-      <path
-        d="M6.05817 15.1878C6.3931 14.6199 6.56975 13.9728 6.56975 13.3135C6.56975 12.6543 6.3931 12.0071 6.05817 11.4393L0.119808 1.37419C0.0220386 1.19893 -0.0158925 0.996552 0.0117708 0.797776C0.0394342 0.599001 0.131181 0.414674 0.273091 0.272764C0.415001 0.130854 0.599329 0.0391061 0.798104 0.0114427C0.996879 -0.0162206 1.19925 0.0217104 1.37452 0.119479L11.4409 6.05654C12.0084 6.39142 12.6553 6.56816 13.3143 6.56839C13.9733 6.56862 14.6203 6.39233 15.1881 6.05784L25.2532 0.11948C25.4286 0.0207799 25.6315 -0.0178276 25.8309 0.00954848C26.0303 0.0369245 26.2152 0.12878 26.3576 0.271102C26.4999 0.413423 26.5917 0.598396 26.6191 0.797798C26.6465 0.997201 26.6079 1.20009 26.5092 1.3755L20.5695 11.4393C20.2346 12.0071 20.0579 12.6543 20.0579 13.3135C20.0579 13.9728 20.2346 14.6199 20.5695 15.1878L26.5092 25.2515C26.6088 25.4271 26.6481 25.6305 26.621 25.8305C26.594 26.0306 26.502 26.2162 26.3593 26.3589C26.2165 26.5017 26.0309 26.5936 25.8308 26.6207C25.6308 26.6478 25.4274 26.6085 25.2519 26.5089L15.1881 20.5692C14.6203 20.2343 13.9731 20.0576 13.3138 20.0576C12.6546 20.0576 12.0074 20.2343 11.4396 20.5692L1.37452 26.5076C1.19911 26.6063 0.996223 26.6449 0.796821 26.6175C0.597419 26.5901 0.412445 26.4983 0.270124 26.3559C0.127802 26.2136 0.0359483 26.0286 0.00857227 25.8292C-0.0188038 25.6298 0.0198006 25.427 0.1185 25.2515L6.05817 15.1878Z"
-        fill={fill}
-      />
-      <path
-        d="M94.8263 1.19826L96.89 3.22866C97.356 3.66136 98.0883 4.32706 98.0883 5.55861V26.6281L93.6281 26.6281V15.5774L47.0622 15.5441L44.8987 17.741L44.8987 26.6281H40.4385L40.4385 16.6426C40.4385 15.411 41.1707 14.7453 41.6367 14.3126L43.7004 12.2822C44.1664 11.8162 44.7655 11.0839 45.9971 11.0839L93.6281 11.1172V6.65702L91.4312 4.42692L45.9971 4.42692V0L92.5296 0C93.7612 0 94.3603 0.732271 94.8263 1.19826Z"
-        fill={fill}
-      />
-      <path
-        d="M218.198 0V5.55861C218.198 6.79016 217.399 7.38929 216.966 7.85529L211.574 13.314L216.966 18.7728C217.399 19.2388 218.198 19.8379 218.198 21.0695V26.6281H213.738V22.1679L207.114 15.5441L171.632 15.5441L165.008 22.1679V26.6281L160.548 26.6281V21.0695C160.548 19.8379 161.347 19.2388 161.78 18.7728L167.172 13.314L161.78 7.85529C161.347 7.38929 160.548 6.79016 160.548 5.55861V0L165.008 0V4.4602L171.632 11.0839L207.114 11.0839L213.738 4.4602V0L218.198 0Z"
-        fill={fill}
-      />
-      <path
-        d="M285.159 4.42692L234.166 4.42692L231.969 6.65702V11.0881L285.159 11.0881V21.1028C285.159 22.301 284.427 22.9667 283.961 23.3994L281.897 25.4298C281.431 25.8958 280.832 26.6281 279.6 26.6281L227.509 26.6281V22.2012L278.502 22.2012L280.699 19.9711V15.5483L227.509 15.5483V5.52533C227.509 4.32706 228.241 3.66136 228.707 3.22866L230.771 1.19826C231.237 0.732273 231.836 0 233.068 0L285.159 0V4.42692Z"
-        fill={fill}
-      />
-      <path d="M225.101 0V26.6281H220.641V0L225.101 0Z" fill={fill} />
-      <path
-        d="M106.067 0L158.158 0V13.3622L155.962 15.559L104.969 15.559V19.9299L107.199 22.1933L158.158 22.1933V26.587L106.067 26.587C104.836 26.587 104.237 25.8547 103.771 25.3887L101.707 23.3583C101.241 22.9256 100.509 22.2599 100.509 21.0284V5.52533C100.509 4.32706 101.241 3.66136 101.707 3.22866L103.771 1.19826C104.237 0.732273 104.836 0 106.067 0ZM104.969 11.0988L153.698 11.0988V4.39363L107.199 4.39363L104.969 6.65702V11.0988Z"
-        fill={fill}
-      />
-    </svg>
-  );
-}
+import { AexisLogo } from "./components/icons/AexisLogo";
 
 export default function Home() {
   return (
-    <main className="flex min-h-screen w-full flex-col items-start justify-center bg-background p-8 sm:p-32 font-sans text-foreground gap-8">
-      <AexLogo
-        fill="currentColor"
-        className="h-auto w-full max-w-[286px] text-foreground"
-      />
-      <p className="text-pretty font-bold">Research and engineering for emergent design and technology.</p>
-      <p><a href="mailto:x@aex.is" className="border-b border-foreground hover:border-b hover:border-foreground/20 transition-colors pb-1.5">Send Message</a></p>
+    <main className="h-[calc(100vh-4rem)] w-[calc(100vw-4rem)]">
+      <div className="overflow-y-auto w-full h-full relative grid grid-cols-4 [grid-auto-rows:96px] gap-x-4 gap-y-24 bg-background px-4 pb-6 pt-6 font-sans text-foreground border rounded-4xl md:grid-cols-8 md:[grid-auto-rows:112px] md:gap-x-6 md:gap-y-28 md:px-6 md:pb-8 md:pt-8 lg:grid-cols-10 lg:[grid-auto-rows:128px] lg:gap-x-8 lg:gap-y-32 lg:px-8 lg:pb-8 lg:pt-8">
+        <div className="col-start-1 col-span-4 row-start-1 self-start flex flex-col gap-8 items-end text-right">
+          <AexisLogo fill="currentColor" className="text-foreground" />
+          <p className="mt-4 w-full text-pretty text-md">
+            Research, design, and engineering for emergent ventures.
+          </p>
+          <p className="mt-4 w-full text-pretty text-md">
+            Research, design, and engineering for emergent ventures.
+          </p>
+          <p className="mt-4 w-full text-pretty text-md">
+            Research, design, and engineering for emergent ventures.
+          </p>
+          <p className="mt-4 w-full text-pretty text-md">
+            Research, design, and engineering for emergent ventures.
+          </p>
+          <p className="mt-4 w-full text-pretty text-md">
+            Research, design, and engineering for emergent ventures.
+          </p>
+          <p className="mt-4 w-full text-pretty text-md">
+            Research, design, and engineering for emergent ventures.
+          </p>
+          <p className="mt-4 w-full text-pretty text-md">
+            Research, design, and engineering for emergent ventures.
+          </p>
+          <p className="mt-4 w-full text-pretty text-md">
+            Research, design, and engineering for emergent ventures.
+          </p>
+          <p className="mt-4 w-full text-pretty text-md">
+            Research, design, and engineering for emergent ventures.
+          </p>
+          <p className="mt-4 w-full text-pretty text-md">
+            Research, design, and engineering for emergent ventures.
+          </p>
+          <p className="mt-4 w-full text-pretty text-md">
+            Research, design, and engineering for emergent ventures.
+          </p>
+          <p className="mt-4 w-full text-pretty text-md">
+            Research, design, and engineering for emergent ventures.
+          </p>
+        </div>
+        <div className="col-start-8 col-end-11 theme-invert p-8 rounded-xl sticky top-0">
+          lol hey!
+        </div>
+      </div>
     </main>
   );
 }

@@ -3,7 +3,10 @@ import localFont from "next/font/local";
 import "./globals.css";
 
 const siteFont = localFont({
-  src: "../public/font.woff",
+  src: [
+    { path: "./fonts/regular.woff2", weight: "400", style: "normal" },
+    { path: "./fonts/medium.woff2", weight: "700", style: "normal" },
+  ],
   variable: "--font-site",
   display: "swap",
 });
@@ -19,10 +22,8 @@ export default function RootLayout({
   children: React.ReactNode;
 }>) {
   return (
-    <html lang="en">
-      <body className={`${siteFont.variable} antialiased`}>
-        {children}
-      </body>
+    <html lang="en" className={`${siteFont.variable} theme-aexis`}>
+      <body className="antialiased p-8">{children}</body>
     </html>
   );
 }
